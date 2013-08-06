@@ -7,3 +7,8 @@ AutoDoc/: bf0142d Merge branch 'gendoc' into devel
 Versions:
 2013.07.31 which is Sebas' version
 2013.07.30 which is Max' version
+
+AutoDocTestPackage/: e3dd5d7 Update to match entities removal
+
+Versions:
+2013.07.31 which is Sebas' version
