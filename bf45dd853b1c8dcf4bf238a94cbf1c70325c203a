@@ -195,3 +195,10 @@ index 3b9dfe8..e7ceb89 100644
  <Heading>global</Heading>
  <#Include Label="ATestGlobalFunction7C90145C8204041E">
  <#Include Label="GlobalVariable81104ACC7DFB7372">
+
+AutoDoc/: bf45dd8 Merge branch 'master' into devel
+
+Versions:
+2013.08.09:09:51 which is Sebas' version
+2013.07.30 which is Max' version
+2013.08.08.23:06 which is Mohamed's version
