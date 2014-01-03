@@ -1,3 +1,10 @@
 Build SUCCESSFUL
 
 For details see http://emmy.math.rwth-aachen.de:8081/job/Max_AutoDoc/21/
+
+AutoDoc/: c392cd7 Get rid of CreateAutomaticDocumentation()
+
+Versions:
+2014.01.01 which is Sebas' version
+2014.01.03 which is Max' version
+2013.11.01 which is Mohamed's version
